@@ -1,4 +1,4 @@
 AGA	*
 AGG	*
-ATA	M start
+ATA	M	start
 TGA	W
